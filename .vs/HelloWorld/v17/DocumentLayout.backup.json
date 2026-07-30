@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\HelloWorld.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|solutionrelative:HelloWorld.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|solutionrelative:io.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|solutionrelative:io.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "io.h",
+              "DocumentMoniker": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.h",
+              "RelativeDocumentMoniker": "io.h",
+              "ToolTip": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.h",
+              "RelativeToolTip": "io.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-07-29T18:10:29.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "HelloWorld.cpp",
-              "DocumentMoniker": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\HelloWorld.cpp",
-              "RelativeDocumentMoniker": "HelloWorld.cpp",
-              "ToolTip": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\HelloWorld.cpp",
-              "RelativeToolTip": "HelloWorld.cpp",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-05-07T05:39:12.438Z",
+              "WhenOpened": "2026-07-29T17:59:03.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "io.cpp",
+              "DocumentMoniker": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.cpp",
+              "RelativeDocumentMoniker": "io.cpp",
+              "ToolTip": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.cpp",
+              "RelativeToolTip": "io.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-29T18:08:37.712Z",
               "EditorCaption": ""
             }
           ]

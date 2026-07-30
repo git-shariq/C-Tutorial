@@ -1,0 +1,11 @@
+#include "pch.h"
+#include <iostream>
+#include "io.h"
+
+
+int main()
+{
+	int a{ readNumber()};
+	int b{ readNumber() };
+	writeAnswer(a+b);
+}
