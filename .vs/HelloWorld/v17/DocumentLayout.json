@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|solutionrelative:io.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|solutionrelative:io.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4D52486-463E-4887-B4DB-5431B7917391}|HelloWorld.vcxproj|C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
@@ -34,34 +34,32 @@
               "RelativeToolTip": "io.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-07-29T18:10:29.392Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-29T18:10:29.392Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "main.cpp",
               "DocumentMoniker": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\main.cpp",
               "RelativeDocumentMoniker": "main.cpp",
               "ToolTip": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\main.cpp",
               "RelativeToolTip": "main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-07-29T17:59:03.247Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "io.cpp",
               "DocumentMoniker": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.cpp",
               "RelativeDocumentMoniker": "io.cpp",
               "ToolTip": "C:\\Users\\shari\\Documents\\C\u002B\u002B\\HelloWorld\\io.cpp",
               "RelativeToolTip": "io.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-07-29T18:08:37.712Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-29T18:08:37.712Z"
             }
           ]
         }
